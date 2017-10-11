@@ -4,9 +4,10 @@
 
 #### 输入
 暂无，需要身份认证时再说
-{
-    "uid":"asdfasdfasdf"
-}
+
+{  
+    "uid":"asdfasdfasdf"  
+}  
     
 #### 输出
 {
